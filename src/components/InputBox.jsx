@@ -54,7 +54,7 @@ function InputBox({
             return (
               <option key={currency} value={currency}>
                 {data
-                  ? `${data.flag} ${data.name} - ${data.country}`
+                  ? `${data.code}- ${data.currency} - ${data.country}- ${data.flag}`
                   : currency.toUpperCase()}
               </option>
             );
